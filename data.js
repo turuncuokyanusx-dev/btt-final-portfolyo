@@ -423,7 +423,7 @@ const D={
    ],
    [
     "1/95 Ortaklık Konseyi Kararı",
-    "https://ab.gov.tr/files/ardb/evt/1_avrupa_birligi/1_3_antlasmalar/1_3_8_gumruk_birligi_karari_1995.pdf"
+    "https://www.ab.gov.tr/files/ardb/1_95_sayili_ortaklik_konseyi_karari.pdf"
    ]
   ]
  ],
